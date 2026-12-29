@@ -274,7 +274,15 @@
                 </span>
               </div>
             </td>
-            <td><warning /></td>
+            <td>
+              <div class="d-flex justify-content-center align-items-center">
+                <small class="d-flex justify-content-center flex-column">
+                  <span><i class="fa-solid fa-check text-success" /> <a href="https://owasp.org/www-project-web-security-testing-guide/" target="_blank" rel="noopener">OWASP Testing Guides</a></span>
+                  <span><i class="fa-solid fa-check text-success" /> NIST SP 800-115</span>
+                  <span><i class="fa-solid fa-check text-success" /> PTES</span>
+                </small>
+              </div>
+            </td>
             <td><success /></td>
             <td><success /></td>
             <td>
