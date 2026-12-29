@@ -266,6 +266,34 @@
           </tr>
 
           <tr>
+            <th scope="row"><a target="_blank" href="https://knacksec.com/">Knack Security</a></th>
+            <td>
+              <div class="d-flex justify-content-center">
+                <span class="d-flex align-items-center justify-content-center">
+                  CA$6k+
+                </span>
+              </div>
+            </td>
+            <td>
+              <div class="d-flex justify-content-center align-items-center">
+                <small class="d-flex justify-content-center flex-column">
+                  <span><i class="fa-solid fa-check text-success" /> <a href="https://owasp.org/www-project-web-security-testing-guide/" target="_blank" rel="noopener">OWASP Testing Guides</a></span>
+                  <span><i class="fa-solid fa-check text-success" /> NIST SP 800-115</span>
+                  <span><i class="fa-solid fa-check text-success" /> PTES</span>
+                </small>
+              </div>
+            </td>
+            <td><success /></td>
+            <td><success /></td>
+            <td>
+              <ul>
+                <li>Retest included</li>
+                <li>Also tests AI agents and chatbots</li>
+              </ul>
+            </td>
+          </tr>
+
+          <tr>
             <th scope="row"><a target="_blank" href="https://kobalt.io/pentest/">Kobalt</a></th>
             <td>
               <div class="d-flex justify-content-center">
