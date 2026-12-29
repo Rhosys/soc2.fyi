@@ -266,6 +266,26 @@
           </tr>
 
           <tr>
+            <th scope="row"><a target="_blank" href="https://knacksec.com/">Knack Security</a></th>
+            <td>
+              <div class="d-flex justify-content-center">
+                <span class="d-flex align-items-center justify-content-center">
+                  CA$6k+
+                </span>
+              </div>
+            </td>
+            <td><warning /></td>
+            <td><success /></td>
+            <td><success /></td>
+            <td>
+              <ul>
+                <li>Retest included</li>
+                <li>Also tests AI agents and chatbots</li>
+              </ul>
+            </td>
+          </tr>
+
+          <tr>
             <th scope="row"><a target="_blank" href="https://kobalt.io/pentest/">Kobalt</a></th>
             <td>
               <div class="d-flex justify-content-center">
